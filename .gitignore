@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+cache/
+logs/
+*.log
+
+*.csv
+!docs/*.csv
+
+*_predictions_v7.csv
+*_window_predictions_v7.csv
+*_withDatetime_labeled.csv
+merged_*.csv
+
+.DS_Store
+Thumbs.db
