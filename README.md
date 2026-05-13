@@ -45,8 +45,6 @@ uses `models/v7_cv/fold_1_best_state.pth` through `fold_5_best_state.pth`.
 
 - The v2 latest tuning record reports best mean macro-F1 around `0.62465`.
 - The prediction pipeline uses the 5-fold ensemble under `models/v7_cv/`.
-- `--assign center` produces sparse center-point labels; use `--assign vote` or
-  `--assign full` if dense per-row labels are needed.
-- The package intentionally excludes cache files, logs, and Optuna databases.
+- The package excludes cache files, logs, and Optuna databases.
 - Full training checkpoints are not included; the prediction-ready state dicts
   are included instead to keep the repository smaller.
